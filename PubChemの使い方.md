@@ -16,11 +16,32 @@
 
 ### 研究のキーワード
 
-* [Web 2.0](https://ja.wikipedia.org/wiki/Web_2.0)「ドキュメントの網」　⇒　[Web3](https://ja.wikipedia.org/wiki/Web3)「データの網」
+* [糖鎖](https://ja.wikipedia.org/wiki/%E7%B3%96%E9%8E%96)
+
+![image](https://user-images.githubusercontent.com/2530360/189465941-4189036c-0d00-4ca0-ad49-6d9f2928b977.png)
+
+
+* [Web 2.0](https://ja.wikipedia.org/wiki/Web_2.0)「ドキュメントの網」　⇒　[Web3](https://ja.wikipedia.org/wiki/Web3)「**データの網**」
 
 * [セマンティック・ウェブ](https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%82%A6%E3%82%A7%E3%83%96)
 
+  * **ウェブページの意味を扱うことを可能とする標準やツール群の開発**によってワールド・ワイド・ウェブの利便性を向上させるプロジェクト(wikipedia)
+
+* [Resource Description Framework (RDF)](https://ja.wikipedia.org/wiki/Resource_Description_Framework)
+
+  * RDFでは、主語 述語 目的語 の3つの要素で[リソース](https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9)を表現する。
+![image](https://user-images.githubusercontent.com/2530360/189465874-bd8af216-fbdd-4600-8a88-2db9173c2183.png)
+
+
+  * [オントロジー (情報科学)](https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%B3%E3%83%88%E3%83%AD%E3%82%B8%E3%83%BC_(%E6%83%85%E5%A0%B1%E7%A7%91%E5%AD%A6))
+
+    * 知識をある領域（ドメイン）内の「概念」並びに「概念間の関係」のなす[順序組]とみなしたときの形式的表現であり、そのドメイン内のエンティティ（実体）を理由付けしたり、ドメインを記述するのに使われる。(wikipedia)
+
 * [オープンサイエンス](https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9)
+
+* [データベース](https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9)
+
+* [リポジトリ](https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA)
 
 ### 表記法
 
