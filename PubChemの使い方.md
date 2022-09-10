@@ -14,6 +14,14 @@
   
 ## 研究について
 
+### 研究のキーワード
+
+* [Web 2.0](https://ja.wikipedia.org/wiki/Web_2.0)「ドキュメントの網」　⇒　[Web3](https://ja.wikipedia.org/wiki/Web3)「データの網」
+
+* [セマンティック・ウェブ](https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%82%A6%E3%82%A7%E3%83%96)
+
+* [オープンサイエンス](https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9)
+
 ### 表記法
 
 * [Symbol Nomenclature For Glycans (SNFG)](https://www.ncbi.nlm.nih.gov/glycans/snfg.html)
