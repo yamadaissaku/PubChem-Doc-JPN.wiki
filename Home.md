@@ -1,1 +1,1 @@
-Welcome to the PubChem-Doc-JPN wiki!
+PubChemの使い方について紹介します。
